@@ -1,0 +1,419 @@
+{
+  "Fungal infection": [
+    "itching",
+    "skin rash",
+    "nodal skin eruptions",
+    "discromic patches"
+  ],
+  "Drug Reaction": [
+    "skin rash",
+    "stomach pain",
+    "acidity",
+    "ulcers on tongue",
+    "vomiting",
+    "cough",
+    "chest pain",
+    "diarrhea"
+  ],
+  "Malaria": [
+    "chills",
+    "muscle pain",
+    "headache",
+    "high fever"
+  ],
+  "Allergy": [
+    "continuous sneezing",
+    "shivering",
+    "chills",
+    "fatigue",
+    "cough",
+    "high fever",
+    "headache",
+    "swelled lymph nodes",
+    "malaise",
+    "phlegm",
+    "throat irritation",
+    "redness of eyes",
+    "sinus pressure",
+    "runny nose",
+    "congestion",
+    "chest tightness",
+    "loss of smell"
+  ],
+  "Hypothyroidism": [
+    "weight gain",
+    "cold hands and feet",
+    "mood swings",
+    "weight loss",
+    "anxiety",
+    "excessive hunger",
+    "excessive thirst",
+    "frequent urination",
+    "blurred vision"
+  ],
+  "Psoriasis": [
+    "skin peeling",
+    "small dents in nails",
+    "inflammatory nails",
+    "scabbing",
+    "skin rash"
+  ],
+  "Varicose veins": [
+    "swollen legs",
+    "swollen blood vessels",
+    "swelling",
+    "painful walking"
+  ],
+  "Migraine": [
+    "acidity",
+    "indigestion",
+    "headache",
+    "blurred and distorted vision"
+  ],
+  "Vertigo": [
+    "headache",
+    "back pain",
+    "neck pain",
+    "weakness in limbs",
+    "fast heart rate",
+    "swelling of feet",
+    "depression",
+    "irritability",
+    "loss of appetite",
+    "abdominal pain",
+    "excessive hunger"
+  ],
+  "AIDS": [
+    "high fever",
+    "sweating",
+    "headache",
+    "weight loss",
+    "chronic cough",
+    "diarrhea",
+    "swollen lymph nodes"
+  ],
+  "Alcoholic hepatitis": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Osteoarthritis": [
+    "joint pain",
+    "muscle weakness",
+    "stiff neck",
+    "swelling joints",
+    "movement stiffness",
+    "painful walking"
+  ],
+  "Arthritis": [
+    "muscle weakness",
+    "stiff neck",
+    "swelling joints"
+  ],
+  "Paroymsal  positional vertigo": [
+    "headache",
+    "nausea",
+    "loss of appetite",
+    "passage of gases",
+    "abdominal pain",
+    "swelling of stomach",
+    "distended stomach",
+    "bloody stool",
+    "irritation in anus"
+  ],
+  "Acne": [
+    "skin rash",
+    "stomach pain",
+    "acidity"
+  ],
+  "Urinary tract infection": [
+    "continuous urine flow",
+    "internal itching",
+    "passage of gases",
+    "abdominal pain"
+  ],
+  "Pneumonia": [
+    "breathlessness",
+    "family history",
+    "swelling of stomach"
+  ],
+  "Dimorphic hemorrhoids": [
+    "internal itching",
+    "passage of gases",
+    "abdominal pain"
+  ],
+  "Heart attack": [
+    "chest pain",
+    "breathlessness"
+  ],
+  "Viral fever": [
+    "high fever",
+    "headache",
+    "chills"
+  ],
+  "Hepatitis A": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis B": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis C": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis D": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis E": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis F": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis G": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis H": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis I": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis J": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis K": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis L": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis M": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis N": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis O": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis P": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis Q": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis R": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis S": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis T": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis U": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis V": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis W": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis X": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis Y": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ],
+  "Hepatitis Z": [
+    "abdominal pain",
+    "abnormal menstruation",
+    "acidity",
+    "acute liver failure",
+    "fluid overload",
+    "swelling of stomach",
+    "distended stomach",
+    "history of alcohol consumption"
+  ]
+}

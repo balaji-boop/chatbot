@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .test-case { margin: 20px 0; padding: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .result { margin-top: 10px; padding: 10px; background: #f5f5f5; border-radius: 3px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        input { width: 300px; padding: 8px; margin: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Disease Prediction API Test</h1>
+    
+    <div class="test-case">
+        <h3>Test Case 1: Fever, Motions and Vomits</h3>
+        <input type="text" id="test1" value="I am suffering from fever, motions and vomits" readonly>
+        <button onclick="testPrediction('test1')">Test Prediction</button>
+        <div id="result1" class="result"></div>
+    </div>
+    
+    <div class="test-case">
+        <h3>Test Case 2: Headache and High Fever</h3>
+        <input type="text" id="test2" value="I have headache and high fever" readonly>
+        <button onclick="testPrediction('test2')">Test Prediction</button>
+        <div id="result2" class="result"></div>
+    </div>
+    
+    <div class="test-case">
+        <h3>Test Case 3: Custom Input</h3>
+        <input type="text" id="test3" placeholder="Enter your symptoms here...">
+        <button onclick="testPrediction('test3')">Test Prediction</button>
+        <div id="result3" class="result"></div>
+    </div>
+
+    <script>
+        async function testPrediction(inputId) {
+            const input = document.getElementById(inputId);
+            const resultDiv = document.getElementById('result' + inputId.slice(-1));
+            const text = input.value.trim();
+            
+            if (!text) {
+                resultDiv.innerHTML = '<p style="color: red;">Please enter some symptoms.</p>';
+                return;
+            }
+            
+            resultDiv.innerHTML = '<p>Testing...</p>';
+            
+            try {
+                const response = await fetch('http://localhost:5000/predict_from_text', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ text: text })
+                });
+                
+                const result = await response.json();
+                
+                if (response.ok) {
+                    resultDiv.innerHTML = `
+                        <h4>✅ Prediction Successful!</h4>
+                        <p><strong>Disease:</strong> ${result.disease}</p>
+                        <p><strong>Confidence:</strong> ${(result.confidence * 100).toFixed(1)}%</p>
+                        <p><strong>Matched Symptoms:</strong> ${result.matched_symptoms.join(', ')}</p>
+                        <p><strong>Extracted Symptoms:</strong> ${result.extracted_symptoms.join(', ')}</p>
+                        <p><strong>Precautions:</strong></p>
+                        <ul>
+                            ${result.precautions.map(p => `<li>${p}</li>`).join('')}
+                        </ul>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `
+                        <h4>❌ Error</h4>
+                        <p><strong>Error:</strong> ${result.error}</p>
+                        ${result.suggestions ? `<p><strong>Suggestions:</strong> ${result.suggestions}</p>` : ''}
+                    `;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <h4>❌ Connection Error</h4>
+                    <p>Could not connect to the API server. Make sure the backend is running on port 5000.</p>
+                    <p>Error: ${error.message}</p>
+                `;
+            }
+        }
+        
+        // Test the first two cases automatically
+        window.onload = function() {
+            setTimeout(() => testPrediction('test1'), 1000);
+            setTimeout(() => testPrediction('test2'), 2000);
+        };
+    </script>
+</body>
+</html>
+

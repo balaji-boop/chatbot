@@ -1,0 +1,483 @@
+{
+  "itching": [
+    "Fungal infection"
+  ],
+  "skin rash": [
+    "Fungal infection",
+    "Drug Reaction",
+    "Psoriasis",
+    "Acne"
+  ],
+  "nodal skin eruptions": [
+    "Fungal infection"
+  ],
+  "discromic patches": [
+    "Fungal infection"
+  ],
+  "stomach pain": [
+    "Drug Reaction",
+    "Acne"
+  ],
+  "acidity": [
+    "Drug Reaction",
+    "Migraine",
+    "Alcoholic hepatitis",
+    "Acne",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "ulcers on tongue": [
+    "Drug Reaction"
+  ],
+  "vomiting": [
+    "Drug Reaction"
+  ],
+  "cough": [
+    "Drug Reaction",
+    "Allergy"
+  ],
+  "chest pain": [
+    "Drug Reaction",
+    "Heart attack"
+  ],
+  "diarrhea": [
+    "Drug Reaction",
+    "AIDS"
+  ],
+  "chills": [
+    "Malaria",
+    "Allergy",
+    "Viral fever"
+  ],
+  "muscle pain": [
+    "Malaria"
+  ],
+  "headache": [
+    "Malaria",
+    "Allergy",
+    "Migraine",
+    "Vertigo",
+    "AIDS",
+    "Paroymsal  positional vertigo",
+    "Viral fever"
+  ],
+  "high fever": [
+    "Malaria",
+    "Allergy",
+    "AIDS",
+    "Viral fever"
+  ],
+  "continuous sneezing": [
+    "Allergy"
+  ],
+  "shivering": [
+    "Allergy"
+  ],
+  "fatigue": [
+    "Allergy"
+  ],
+  "swelled lymph nodes": [
+    "Allergy"
+  ],
+  "malaise": [
+    "Allergy"
+  ],
+  "phlegm": [
+    "Allergy"
+  ],
+  "throat irritation": [
+    "Allergy"
+  ],
+  "redness of eyes": [
+    "Allergy"
+  ],
+  "sinus pressure": [
+    "Allergy"
+  ],
+  "runny nose": [
+    "Allergy"
+  ],
+  "congestion": [
+    "Allergy"
+  ],
+  "chest tightness": [
+    "Allergy"
+  ],
+  "loss of smell": [
+    "Allergy"
+  ],
+  "weight gain": [
+    "Hypothyroidism"
+  ],
+  "cold hands and feet": [
+    "Hypothyroidism"
+  ],
+  "mood swings": [
+    "Hypothyroidism"
+  ],
+  "weight loss": [
+    "Hypothyroidism",
+    "AIDS"
+  ],
+  "anxiety": [
+    "Hypothyroidism"
+  ],
+  "excessive hunger": [
+    "Hypothyroidism",
+    "Vertigo"
+  ],
+  "excessive thirst": [
+    "Hypothyroidism"
+  ],
+  "frequent urination": [
+    "Hypothyroidism"
+  ],
+  "blurred vision": [
+    "Hypothyroidism"
+  ],
+  "skin peeling": [
+    "Psoriasis"
+  ],
+  "small dents in nails": [
+    "Psoriasis"
+  ],
+  "inflammatory nails": [
+    "Psoriasis"
+  ],
+  "scabbing": [
+    "Psoriasis"
+  ],
+  "swollen legs": [
+    "Varicose veins"
+  ],
+  "swollen blood vessels": [
+    "Varicose veins"
+  ],
+  "swelling": [
+    "Varicose veins"
+  ],
+  "painful walking": [
+    "Varicose veins",
+    "Osteoarthritis"
+  ],
+  "indigestion": [
+    "Migraine"
+  ],
+  "blurred and distorted vision": [
+    "Migraine"
+  ],
+  "back pain": [
+    "Vertigo"
+  ],
+  "neck pain": [
+    "Vertigo"
+  ],
+  "weakness in limbs": [
+    "Vertigo"
+  ],
+  "fast heart rate": [
+    "Vertigo"
+  ],
+  "swelling of feet": [
+    "Vertigo"
+  ],
+  "depression": [
+    "Vertigo"
+  ],
+  "irritability": [
+    "Vertigo"
+  ],
+  "loss of appetite": [
+    "Vertigo",
+    "Paroymsal  positional vertigo"
+  ],
+  "abdominal pain": [
+    "Vertigo",
+    "Alcoholic hepatitis",
+    "Paroymsal  positional vertigo",
+    "Urinary tract infection",
+    "Dimorphic hemorrhoids",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "sweating": [
+    "AIDS"
+  ],
+  "chronic cough": [
+    "AIDS"
+  ],
+  "swollen lymph nodes": [
+    "AIDS"
+  ],
+  "abnormal menstruation": [
+    "Alcoholic hepatitis",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "acute liver failure": [
+    "Alcoholic hepatitis",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "fluid overload": [
+    "Alcoholic hepatitis",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "swelling of stomach": [
+    "Alcoholic hepatitis",
+    "Paroymsal  positional vertigo",
+    "Pneumonia",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "distended stomach": [
+    "Alcoholic hepatitis",
+    "Paroymsal  positional vertigo",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "history of alcohol consumption": [
+    "Alcoholic hepatitis",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hepatitis F",
+    "Hepatitis G",
+    "Hepatitis H",
+    "Hepatitis I",
+    "Hepatitis J",
+    "Hepatitis K",
+    "Hepatitis L",
+    "Hepatitis M",
+    "Hepatitis N",
+    "Hepatitis O",
+    "Hepatitis P",
+    "Hepatitis Q",
+    "Hepatitis R",
+    "Hepatitis S",
+    "Hepatitis T",
+    "Hepatitis U",
+    "Hepatitis V",
+    "Hepatitis W",
+    "Hepatitis X",
+    "Hepatitis Y",
+    "Hepatitis Z"
+  ],
+  "joint pain": [
+    "Osteoarthritis"
+  ],
+  "muscle weakness": [
+    "Osteoarthritis",
+    "Arthritis"
+  ],
+  "stiff neck": [
+    "Osteoarthritis",
+    "Arthritis"
+  ],
+  "swelling joints": [
+    "Osteoarthritis",
+    "Arthritis"
+  ],
+  "movement stiffness": [
+    "Osteoarthritis"
+  ],
+  "nausea": [
+    "Paroymsal  positional vertigo"
+  ],
+  "passage of gases": [
+    "Paroymsal  positional vertigo",
+    "Urinary tract infection",
+    "Dimorphic hemorrhoids"
+  ],
+  "bloody stool": [
+    "Paroymsal  positional vertigo"
+  ],
+  "irritation in anus": [
+    "Paroymsal  positional vertigo"
+  ],
+  "continuous urine flow": [
+    "Urinary tract infection"
+  ],
+  "internal itching": [
+    "Urinary tract infection",
+    "Dimorphic hemorrhoids"
+  ],
+  "breathlessness": [
+    "Pneumonia",
+    "Heart attack"
+  ],
+  "family history": [
+    "Pneumonia"
+  ]
+}

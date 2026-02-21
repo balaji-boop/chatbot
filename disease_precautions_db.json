@@ -1,0 +1,284 @@
+{
+  "Fungal infection": [
+    "keep affected area clean and dry",
+    "avoid sharing personal items",
+    "use antifungal medications as prescribed",
+    "wear breathable clothing"
+  ],
+  "Drug Reaction": [
+    "stop taking the medication immediately",
+    "consult nearest hospital",
+    "stop irritation",
+    "stop taking drug"
+  ],
+  "Malaria": [
+    "Consult nearest hospital",
+    "avoid oily food",
+    "avoid non veg food",
+    "keep mosquitos out"
+  ],
+  "Allergy": [
+    "apply calamine",
+    "cover area with bandage",
+    "Consult a doctor",
+    "use ice to compress itching"
+  ],
+  "Hypothyroidism": [
+    "reduce stress",
+    "exercise",
+    "eat healthy",
+    "get proper sleep"
+  ],
+  "Psoriasis": [
+    "wash hands with warm soapy water",
+    "stop bleeding using pressure",
+    "consult doctor",
+    "salt baths"
+  ],
+  "Varicose veins": [
+    "elevate legs when resting",
+    "wear compression stockings",
+    "exercise regularly",
+    "avoid standing for long periods"
+  ],
+  "Migraine": [
+    "rest in a quiet dark room",
+    "stay hydrated",
+    "take prescribed medications",
+    "avoid trigger foods"
+  ],
+  "Vertigo": [
+    "rest in a comfortable position",
+    "avoid sudden movements",
+    "stay hydrated",
+    "consult a doctor"
+  ],
+  "AIDS": [
+    "consult a healthcare provider",
+    "maintain good hygiene",
+    "avoid sharing needles",
+    "get regular checkups"
+  ],
+  "Alcoholic hepatitis": [
+    "stop alcohol consumption",
+    "consult a doctor",
+    "maintain healthy diet",
+    "get regular liver function tests"
+  ],
+  "Osteoarthritis": [
+    "maintain healthy weight",
+    "exercise regularly",
+    "use assistive devices",
+    "consult a doctor"
+  ],
+  "Arthritis": [
+    "exercise regularly",
+    "maintain healthy weight",
+    "use hot/cold therapy",
+    "consult a doctor"
+  ],
+  "Paroymsal positional vertigo": [
+    "avoid sudden head movements",
+    "rest in comfortable position",
+    "consult a doctor",
+    "stay hydrated"
+  ],
+  "Acne": [
+    "keep face clean",
+    "avoid touching face frequently",
+    "use non-comedogenic products",
+    "consult a doctor"
+  ],
+  "Urinary tract infection": [
+    "drink plenty of water",
+    "maintain good hygiene",
+    "urinate frequently",
+    "consult a doctor"
+  ],
+  "Pneumonia": [
+    "rest and stay hydrated",
+    "take prescribed medications",
+    "avoid smoking",
+    "consult a doctor"
+  ],
+  "Dimorphic hemorrhoids": [
+    "maintain good hygiene",
+    "drink plenty of water",
+    "eat high-fiber foods",
+    "consult a doctor"
+  ],
+  "Heart attack": [
+    "call emergency services immediately",
+    "chew aspirin if prescribed",
+    "rest in comfortable position",
+    "consult a doctor"
+  ],
+  "Viral fever": [
+    "rest and stay hydrated",
+    "take fever-reducing medications",
+    "monitor temperature",
+    "consult a doctor"
+  ],
+  "Peptic ulcer disease": [
+    "avoid spicy foods",
+    "avoid alcohol and smoking",
+    "eat smaller meals",
+    "consult a doctor"
+  ],
+  "Hepatitis A": [
+    "maintain good hygiene",
+    "get vaccinated",
+    "avoid contaminated food/water",
+    "consult a doctor"
+  ],
+  "Hepatitis B": [
+    "get vaccinated",
+    "avoid sharing needles",
+    "use protection during sex",
+    "consult a doctor"
+  ],
+  "Hepatitis C": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis D": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis E": [
+    "maintain good hygiene",
+    "avoid contaminated food/water",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis F": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis G": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis H": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis I": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis J": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis K": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis L": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis M": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis N": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis O": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis P": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis Q": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis R": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis S": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis T": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis U": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis V": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis W": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis X": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis Y": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ],
+  "Hepatitis Z": [
+    "avoid sharing needles",
+    "use protection during sex",
+    "get regular checkups",
+    "consult a doctor"
+  ]
+}

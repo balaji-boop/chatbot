@@ -1,0 +1,48 @@
+Disease,Symptom 1,Symptom 2,Symptom 3,Symptom 4,Symptom 5,Symptom 6,Symptom 7,Symptom 8,Symptom 9,Symptom 10,Symptom 11,Symptom 12,Symptom 13,Symptom 14,Symptom 15,Symptom 16,Symptom 17
+Fungal infection,itching,skin rash,nodal skin eruptions,discromic patches,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Drug Reaction,skin rash,stomach pain,acidity,ulcers on tongue,vomiting,cough,chest pain,diarrhea,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Malaria,chills,muscle pain,headache,high fever,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Allergy,continuous sneezing,shivering,chills,fatigue,cough,high fever,headache,swelled lymph nodes,malaise,phlegm,throat irritation,redness of eyes,sinus pressure,runny nose,congestion,chest tightness,loss of smell
+Hypothyroidism,weight gain,cold hands and feet,mood swings,weight loss,anxiety,excessive hunger,excessive thirst,frequent urination,blurred vision,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Psoriasis,skin peeling,small dents in nails,inflammatory nails,scabbing,skin rash,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Varicose veins,swollen legs,swollen blood vessels,swelling,painful walking,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Migraine,acidity,indigestion,headache,blurred and distorted vision,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Vertigo,headache,back pain,neck pain,weakness in limbs,fast heart rate,swelling of feet,depression,irritability,loss of appetite,abdominal pain,excessive hunger,NaN,NaN,NaN,NaN,NaN,NaN
+AIDS,high fever,sweating,headache,weight loss,chronic cough,diarrhea,swollen lymph nodes,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Alcoholic hepatitis,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Osteoarthritis,joint pain,muscle weakness,stiff neck,swelling joints,movement stiffness,painful walking,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Arthritis,muscle weakness,stiff neck,swelling joints,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Paroymsal  positional vertigo,headache,nausea,loss of appetite,passage of gases,abdominal pain,swelling of stomach,distended stomach,bloody stool,irritation in anus,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Acne,skin rash,stomach pain,acidity,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Urinary tract infection,continuous urine flow,internal itching,passage of gases,abdominal pain,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Pneumonia,breathlessness,family history,swelling of stomach,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Dimorphic hemorrhoids,internal itching,passage of gases,abdominal pain,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Heart attack,chest pain,breathlessness,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Viral fever,high fever,headache,chills,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Peptic ulcer disease,abdominal pain,acidity,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis A,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis B,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis C,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis D,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis E,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis F,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis G,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis H,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis I,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis J,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis K,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis L,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis M,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis N,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis O,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis P,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis Q,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis R,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis S,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis T,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis U,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis V,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis W,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis X,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis Y,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+Hepatitis Z,abdominal pain,abnormal menstruation,acidity,acute liver failure,fluid overload,swelling of stomach,distended stomach,history of alcohol consumption,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
